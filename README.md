@@ -1,8 +1,8 @@
 # northstar-equity-stocks
 
-![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)
-![rank](https://make.fun/badge/predicted-stocks-week-01/k1ubbh0ppers/northstar-equity-stocks/rank.svg)
-![reward](https://make.fun/badge/predicted-stocks-week-01/k1ubbh0ppers/northstar-equity-stocks/reward.svg)
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/k1ubbh0ppers/northstar-equity-stocks/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/k1ubbh0ppers/northstar-equity-stocks/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
 
 A low-variance stock allocation bot for the make.fun
 `predicted-stocks-week-01` bounty on predicted.gg: a $100 prize pool paid
